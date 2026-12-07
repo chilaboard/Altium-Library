@@ -8,7 +8,7 @@ Comprehensive Altium Designer Library with 5,000+ Components, IPC-Compliant Foot
 کتابخانه جامع آلتیوم دیزاینر شامل بیش از ۵,۰۰۰ قطعه الکترونیکی، فوت‌پرینت‌های استاندارد IPC و مدل‌های سه‌بعدی STEP
 
 🌐 Online Component Search / جست‌وجوی آنلاین قطعات:
-👉 github.io
+👉 [جست‌وجوی آنلاین قطعات](https://chilaboard.github.io/Altium-Library/)
 
 ✨ Key Features / ویژگی‌های کلیدی
 
